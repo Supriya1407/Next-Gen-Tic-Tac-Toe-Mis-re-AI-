@@ -1,0 +1,13 @@
+<resources>
+    <!-- App name -->
+    <string name="app_name">Misere Tic-tac-toe</string>
+
+    <!-- Home Screen Buttons -->
+    <string name="play_vs_ai">Play vs AI</string>
+    <string name="play_with_human">Play with a Human</string>
+    <string name="game_history">Game History</string>
+    <string name="how_to_play">How to Play</string>
+
+    <!-- Misc text -->
+    <string name="app_tagline">Make 3 in a row and you lose!</string>
+</resources>
